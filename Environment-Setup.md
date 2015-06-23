@@ -6,7 +6,7 @@ These tools will be required to set up this project:
 - [git](http://git-scm.com/)
 - One of the following building methods:
     - GNU make **(UNIX/MAC)**
-    - Visual Studio 2012 or newer **(WIN)**
+    - Visual Studio 2013 or newer **(WIN)**
     - Xcode **(MAC)**
     - CLion **(UNIX/MAC/WIN)** (Uses Cygwin on windows, which will causing difficulties putting the project together with its dependencies)
 
