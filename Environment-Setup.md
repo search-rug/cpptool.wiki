@@ -4,6 +4,7 @@ These tools will be required to set up this project:
 
 - [CMake](http://www.cmake.org/) 3.2.1 or newer
 - [git](http://git-scm.com/)
+- [Python 2.7+ or 3.4+](https://www.python.org/downloads/) - Required to build Clang/LLVM
 - One of the following building methods:
     - GNU make **(UNIX/MAC)**
     - Visual Studio 2013 or newer **(WIN)**
@@ -62,6 +63,8 @@ On **Unix/Mac** there is likely a `protobuf` package available that can be insta
 On **Windows** the library needs to be seperately compiled to get all the required libraries. Download the [latest stable protobuf release](https://github.com/google/protobuf/releases) (Currently [2.6.1](https://github.com/google/protobuf/releases/tag/v2.6.1)), the windows package will contain the solution files to compile the project in `vsprojects`.
 
 ### Preparing the project
+
+Now clone the CppTool project from [the CppTool repository](https://github.com/search-rug/cpptool). If the project was cloned through ssh (the cloning url was `git://something`), then run the command `git submodule update --init` to download the `CppTool-proto` subproject. Otherwise clone the [CppTool-proto](https://github.com/search-rug/cpptool-proto) inside of the CppTool project directory.
 
 The CppTool project also uses CMake, but it will need to be told where LLVM/Clang were installed.
 Just like the LLVM/Clang build, please specify the following options to CMake while generating the project:
