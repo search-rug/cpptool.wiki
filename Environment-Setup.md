@@ -64,7 +64,7 @@ On **Windows** the library needs to be seperately compiled to get all the requir
 
 ### Preparing the project
 
-Now clone the CppTool project from [the CppTool repository](https://github.com/search-rug/cpptool). If the project was cloned through ssh (the cloning url was `git://something`), then run the command `git submodule update --init` to download the `CppTool-proto` subproject. Otherwise clone the [CppTool-proto](https://github.com/search-rug/cpptool-proto) inside of the CppTool project directory.
+Now clone the CppTool project from [the CppTool repository](https://github.com/search-rug/cpptool). Then run the command `git submodule update --init` to download the `CppTool-proto` subproject. 
 
 The CppTool project also uses CMake, but it will need to be told where LLVM/Clang were installed.
 Just like the LLVM/Clang build, please specify the following options to CMake while generating the project:
